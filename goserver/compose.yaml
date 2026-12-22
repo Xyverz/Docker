@@ -1,0 +1,9 @@
+services:
+  server:
+    build: .
+    environment:
+      PORT: "8992"
+    ports:
+      - "8992:8992"
+  cache:
+    image: goserver
